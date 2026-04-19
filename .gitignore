@@ -130,3 +130,5 @@ dmypy.json
 
 ./Brain_Tumor_Data
 Brain_Tumor_Data/
+*.h5
+*.pkl
